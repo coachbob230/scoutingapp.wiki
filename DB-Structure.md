@@ -1,0 +1,1 @@
+Record the DB structure. Note the names and purposes of each database, table and field. 
