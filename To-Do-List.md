@@ -5,3 +5,4 @@ These items should be made into issues and prioritized.
 * Local storage of data
 * service to sync the data
 * update jquery version
+* Doc DB structure. (from myphpadmin)
